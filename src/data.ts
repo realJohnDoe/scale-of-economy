@@ -493,8 +493,8 @@ export const circlesData: CircleData[] = [
     id: 26,
     name: "an average Ikea store",
     groupPredicate: "working at",
-    numberOfPersons: 460,
-    yearlyTurnOver: 92300000,
+    numberOfPersons: 437,
+    yearlyTurnOver: 100000000,
     imageFileName: "images/ikea.webp",
     trivia: {
       text: "IKEA is Ingvar Kamprad, Elmtaryd, Agunnaryd: its founder, his farm and his village",
@@ -511,6 +511,10 @@ export const circlesData: CircleData[] = [
       {
         name: "Ikea",
         url: "https://www.ikea.com/global/en/our-business/how-we-work/year-in-review-fy25/",
+      },
+      {
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
       },
     ],
   },
