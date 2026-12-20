@@ -519,7 +519,7 @@ export const circlesData: CircleData[] = [
     name: "Cristiano Ronaldo",
     groupPredicate: null,
     numberOfPersons: 1,
-    yearlyTurnOver: 275000000,
+    yearlyTurnOver: 300000000,
     imageFileName: "images/ronaldo.webp",
     trivia: {
       text: "In 2020, Ronaldo became the first footballer to earn $1 billion in his career",
