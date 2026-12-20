@@ -41,12 +41,16 @@ export const circlesData: CircleData[] = [
     groupPredicate: null,
     numberOfPersons: 1,
     turnOverPredicate: EARN_PREDICATE,
-    yearlyTurnOver: 69433,
+    yearlyTurnOver: 54400,
     imageFileName: "images/you.webp",
     sources: [
       {
         name: "Statista",
         url: "https://www.statista.com/statistics/416207/average-annual-wages-germany-y-on-y-in-euros/"
+      },
+      {
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
       }
     ],
   },
@@ -56,12 +60,16 @@ export const circlesData: CircleData[] = [
     groupPredicate: "living in",
     numberOfPersons: 3,
     turnOverPredicate: EARN_PREDICATE,
-    yearlyTurnOver: 138866,
+    yearlyTurnOver: 108800,
     imageFileName: "images/family.webp",
     sources: [
       {
         name: "Statista",
         url: "https://www.statista.com/statistics/416207/average-annual-wages-germany-y-on-y-in-euros/"
+      },
+      {
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
       }
     ],
   },
@@ -71,12 +79,16 @@ export const circlesData: CircleData[] = [
     groupPredicate: null,
     numberOfPersons: 30,
     turnOverPredicate: EARN_PREDICATE,
-    yearlyTurnOver: 1040000,
+    yearlyTurnOver: 816000,
     imageFileName: "images/friends.webp",
     sources: [
       {
         name: "Statista",
         url: "https://www.statista.com/statistics/416207/average-annual-wages-germany-y-on-y-in-euros/"
+      },
+      {
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
       }
     ],
   },
@@ -84,9 +96,9 @@ export const circlesData: CircleData[] = [
     id: 7,
     name: "an average Walmart store",
     groupPredicate: "working at",
-    numberOfPersons: 195,
+    numberOfPersons: 191,
     turnOverPredicate: STORE_PREDICATE,
-    yearlyTurnOver: 63200000,
+    yearlyTurnOver: 64970000,
     imageFileName: "images/walmart.webp",
     trivia: {
       text: "With about 2.1 million staff, Walmart is the world's largest private employer",
@@ -106,9 +118,9 @@ export const circlesData: CircleData[] = [
     id: 8,
     name: "Germany",
     groupPredicate: "living in",
-    numberOfPersons: 83000000,
+    numberOfPersons: 83467000,
     turnOverPredicate: COUNTRY_PREDICATE,
-    yearlyTurnOver: 5010000000000,
+    yearlyTurnOver: 5470000000000,
     imageFileName: "images/germany.webp",
     sources: [
       {
@@ -121,9 +133,9 @@ export const circlesData: CircleData[] = [
     id: 9,
     name: "Bosch",
     groupPredicate: "working at",
-    numberOfPersons: 418000,
+    numberOfPersons: 413000,
     turnOverPredicate: COMPANY_PREDICATE,
-    yearlyTurnOver: 90300000000,
+    yearlyTurnOver: 102830000000,
     imageFileName: "images/bosch.webp",
     trivia: {
       text: "About 94% of Bosch is owned by a charity, the Robert Bosch Stiftung",
@@ -136,6 +148,14 @@ export const circlesData: CircleData[] = [
       {
         name: "Wikipedia",
         url: "https://en.wikipedia.org/wiki/Bosch_(company)"
+      },
+      {
+        name: "Bosch",
+        url: "https://www.bosch.com/company/annual-report/"
+      },
+      {
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
       }
     ],
   },
@@ -143,9 +163,9 @@ export const circlesData: CircleData[] = [
     id: 10,
     name: "China",
     groupPredicate: "living in",
-    numberOfPersons: 1400000000,
+    numberOfPersons: 1404000000,
     turnOverPredicate: COUNTRY_PREDICATE,
-    yearlyTurnOver: 19000000000000,
+    yearlyTurnOver: 21546000000000,
     imageFileName: "images/china.webp",
     trivia: {
       text: "China makes more than half of the world's steel",
@@ -154,15 +174,20 @@ export const circlesData: CircleData[] = [
         url: "https://worldsteel.org/media/press-releases/2025/december-2024-crude-steel-production-and-2024-global-totals/",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/China",
+      },
+    ],
   },
   {
     id: 11,
     name: "India",
     groupPredicate: "living in",
-    numberOfPersons: 1430000000,
+    numberOfPersons: 1480000000,
     turnOverPredicate: COUNTRY_PREDICATE,
-    yearlyTurnOver: 4200000000000,
+    yearlyTurnOver: 4060000000000,
     imageFileName: "images/india.webp",
     trivia: {
       text: "India produces more milk than any other country",
@@ -171,13 +196,18 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/List_of_countries_by_milk_production",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/India",
+      },
+    ],
   },
   {
     id: 12,
     name: "World",
     numberOfPersons: 8300000000,
-    yearlyTurnOver: 117000000000000,
+    yearlyTurnOver: 128000000000000,
     groupPredicate: "living in the",
     imageFileName: "images/world.webp",
     trivia: {
@@ -187,13 +217,22 @@ export const circlesData: CircleData[] = [
         url: "https://www.unfpa.org/press/worlds-population-hits-8-billion-people-un-calls-solidarity-advancing-sustainable-development",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia (population)",
+        url: "https://en.wikipedia.org/wiki/World_population",
+      },
+      {
+        name: "Wikipedia (economy)",
+        url: "https://en.wikipedia.org/wiki/World_economy",
+      },
+    ],
   },
   {
     id: 13,
     name: "Elon Musk",
     numberOfPersons: 1,
-    yearlyTurnOver: 300000000000,
+    yearlyTurnOver: 812000000000,
     groupPredicate: null,
     imageFileName: "images/elon.webp",
     trivia: {
@@ -203,13 +242,18 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/Wealth_of_Elon_Musk",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Forbes",
+        url: "https://www.forbes.com/profile/elon-musk/",
+      },
+    ],
   },
   {
     id: 14,
     name: "USA",
-    numberOfPersons: 340000000,
-    yearlyTurnOver: 30600000000000,
+    numberOfPersons: 342000000,
+    yearlyTurnOver: 32600000000000,
     groupPredicate: "living in the",
     imageFileName: "images/usa.webp",
     trivia: {
@@ -219,13 +263,18 @@ export const circlesData: CircleData[] = [
         url: "https://www.bis.org/statistics/rpfx25_fx.htm",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/United_States",
+      },
+    ],
   },
   {
     id: 15,
     name: "Amazon",
-    numberOfPersons: 1556000,
-    yearlyTurnOver: 638000000000,
+    numberOfPersons: 1576000,
+    yearlyTurnOver: 717000000000,
     groupPredicate: "working at",
     imageFileName: "images/amazon.webp",
     trivia: {
@@ -235,13 +284,18 @@ export const circlesData: CircleData[] = [
         url: "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/Amazon_(company)",
+      },
+    ],
   },
   {
     id: 16,
     name: "State Grid Corporation of China",
     numberOfPersons: 1361000,
-    yearlyTurnOver: 546000000000,
+    yearlyTurnOver: 555000000000,
     groupPredicate: "working at the",
     imageFileName: "images/state-grid.webp",
     trivia: {
@@ -251,13 +305,18 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China",
+      },
+    ],
   },
   {
     id: 17,
     name: "Africa",
-    numberOfPersons: 1390000000,
-    yearlyTurnOver: 2820000000000,
+    numberOfPersons: 1470000000,
+    yearlyTurnOver: 3560000000000,
     groupPredicate: "living in",
     imageFileName: "images/africa.webp",
     trivia: {
@@ -267,13 +326,18 @@ export const circlesData: CircleData[] = [
         url: "https://www.pewresearch.org/short-reads/2026/05/19/5-facts-about-africas-population-growth/",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/Economy_of_Africa",
+      },
+    ],
   },
   {
     id: 18,
     name: "Stuttgart",
-    numberOfPersons: 612000,
-    yearlyTurnOver: 59000000000,
+    numberOfPersons: 609000,
+    yearlyTurnOver: 80240000000,
     groupPredicate: "living in",
     imageFileName: "images/stuttgart.webp",
     trivia: {
@@ -283,13 +347,22 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/Stuttgart",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Statistik BW",
+        url: "https://www.statistik-bw.de/volkswirtschaft-und-branchen/gesamtwirtschaft-und-konjunktur/volkswirtschaftliche-gesamtrechnungen/",
+      },
+      {
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+      },
+    ],
   },
   {
     id: 19,
     name: "OpenAI",
-    numberOfPersons: 3000,
-    yearlyTurnOver: 3700000000,
+    numberOfPersons: 4500,
+    yearlyTurnOver: 13100000000,
     groupPredicate: "working at",
     imageFileName: "images/open-ai.webp",
     trivia: {
@@ -299,14 +372,19 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/OpenAI",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/OpenAI",
+      },
+    ],
   },
   {
     id: 20,
     name: "Malawi",
     groupPredicate: "living in",
-    numberOfPersons: 21240000,
-    yearlyTurnOver: 13176000000,
+    numberOfPersons: 23000000,
+    yearlyTurnOver: 18300000000,
     imageFileName: "images/malawi.webp",
     trivia: {
       text: "Tobacco is Malawi's biggest export, bringing in around half of its export earnings",
@@ -326,8 +404,8 @@ export const circlesData: CircleData[] = [
     id: 22,
     name: "Ukraine",
     groupPredicate: "living in",
-    numberOfPersons: 32862000,
-    yearlyTurnOver: 205000000000,
+    numberOfPersons: 32400000,
+    yearlyTurnOver: 229000000000,
     imageFileName: "images/ukraine.webp",
     trivia: {
       text: "Before 2022, Ukraine was the world's largest exporter of sunflower oil",
@@ -347,8 +425,8 @@ export const circlesData: CircleData[] = [
     id: 23,
     name: "European Union",
     groupPredicate: "living in the",
-    numberOfPersons: 450000000,
-    yearlyTurnOver: 21000000000000,
+    numberOfPersons: 452000000,
+    yearlyTurnOver: 22800000000000,
     imageFileName: "images/eu.webp",
     sources: [
       {
@@ -362,7 +440,7 @@ export const circlesData: CircleData[] = [
     name: "The Lego Group",
     groupPredicate: "working at the",
     numberOfPersons: 31282,
-    yearlyTurnOver: 11670000000,
+    yearlyTurnOver: 10760000000,
     imageFileName: "images/lego.webp",
     trivia: {
       text: "Lego makes around 300 million tiny tyres a year, a Guinness World Record",
@@ -376,14 +454,22 @@ export const circlesData: CircleData[] = [
         name: "Wikipedia",
         url: "https://en.wikipedia.org/wiki/The_Lego_Group",
       },
+      {
+        name: "ECB (DKK)",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-dkk.en.html",
+      },
+      {
+        name: "ECB (USD)",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+      },
     ],
   },
   {
     id: 25,
     name: "an average Aldi store",
     groupPredicate: "working at",
-    numberOfPersons: 22,
-    yearlyTurnOver: 8880000,
+    numberOfPersons: 23,
+    yearlyTurnOver: 10020000,
     imageFileName: "images/aldi.webp",
     trivia: {
       text: "Since 1960, Aldi has been two separate companies: Aldi Nord and Aldi Süd",
@@ -397,14 +483,18 @@ export const circlesData: CircleData[] = [
         name: "Wikipedia",
         url: "https://en.wikipedia.org/wiki/Aldi",
       },
+      {
+        name: "Wikipedia (Trader Joe's)",
+        url: "https://en.wikipedia.org/wiki/Trader_Joe%27s",
+      },
     ],
   },
   {
     id: 26,
     name: "an average Ikea store",
     groupPredicate: "working at",
-    numberOfPersons: 460,
-    yearlyTurnOver: 92300000,
+    numberOfPersons: 437,
+    yearlyTurnOver: 100000000,
     imageFileName: "images/ikea.webp",
     trivia: {
       text: "IKEA is Ingvar Kamprad, Elmtaryd, Agunnaryd: its founder, his farm and his village",
@@ -419,17 +509,17 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/IKEA",
       },
       {
-        name: "Ikea",
-        url: "https://www.ikea.com/global/en/our-business/how-we-work/year-in-review-fy25/",
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
       },
     ],
   },
   {
     id: 27,
-    name: "Christiano Ronaldo",
+    name: "Cristiano Ronaldo",
     groupPredicate: null,
     numberOfPersons: 1,
-    yearlyTurnOver: 275000000,
+    yearlyTurnOver: 300000000,
     imageFileName: "images/ronaldo.webp",
     trivia: {
       text: "In 2020, Ronaldo became the first footballer to earn $1 billion in his career",
@@ -470,8 +560,8 @@ export const circlesData: CircleData[] = [
     id: 29,
     name: "Extreme Poverty",
     groupPredicate: "living in",
-    numberOfPersons: 710000000,
-    yearlyTurnOver: 492385000000,
+    numberOfPersons: 831000000,
+    yearlyTurnOver: 909945000000,
     imageFileName: "images/extreme-poverty.webp",
     trivia: {
       text: "In 1990, more than a third of humanity lived in extreme poverty",
@@ -491,8 +581,8 @@ export const circlesData: CircleData[] = [
     id: 30,
     name: "NASA",
     groupPredicate: "working at",
-    numberOfPersons: 17960,
-    yearlyTurnOver: 25400000000,
+    numberOfPersons: 21000,
+    yearlyTurnOver: 24400000000,
     imageFileName: "images/nasa.webp",
     trivia: {
       text: "In 1966, NASA got 4.4% of the US federal budget; today it gets under 0.5%",
@@ -525,7 +615,7 @@ export const circlesData: CircleData[] = [
     sources: [
       {
         name: "Wikipedia",
-        url: "https://en.wikipedia.org/wiki/Harvard_University",
+        url: "https://en.wikipedia.org/wiki/Stanford_University",
       },
     ],
   },
