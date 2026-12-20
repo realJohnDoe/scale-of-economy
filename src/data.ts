@@ -331,8 +331,8 @@ export const circlesData: CircleData[] = [
   {
     id: 18,
     name: "Stuttgart",
-    numberOfPersons: 612000,
-    yearlyTurnOver: 59000000000,
+    numberOfPersons: 609000,
+    yearlyTurnOver: 80240000000,
     groupPredicate: "living in",
     imageFileName: "images/stuttgart.webp",
     trivia: {
@@ -342,7 +342,16 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/Stuttgart",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Statistik BW",
+        url: "https://www.statistik-bw.de/volkswirtschaft-und-branchen/gesamtwirtschaft-und-konjunktur/volkswirtschaftliche-gesamtrechnungen/",
+      },
+      {
+        name: "ECB",
+        url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+      },
+    ],
   },
   {
     id: 19,
