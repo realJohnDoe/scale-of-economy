@@ -390,8 +390,8 @@ export const circlesData: CircleData[] = [
     id: 22,
     name: "Ukraine",
     groupPredicate: "living in",
-    numberOfPersons: 32862000,
-    yearlyTurnOver: 205000000000,
+    numberOfPersons: 32400000,
+    yearlyTurnOver: 229000000000,
     imageFileName: "images/ukraine.webp",
     trivia: {
       text: "Before 2022, Ukraine was the world's largest exporter of sunflower oil",
