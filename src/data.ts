@@ -411,8 +411,8 @@ export const circlesData: CircleData[] = [
     id: 23,
     name: "European Union",
     groupPredicate: "living in the",
-    numberOfPersons: 450000000,
-    yearlyTurnOver: 21000000000000,
+    numberOfPersons: 452000000,
+    yearlyTurnOver: 22800000000000,
     imageFileName: "images/eu.webp",
     sources: [
       {
