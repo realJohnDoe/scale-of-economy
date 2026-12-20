@@ -295,7 +295,7 @@ export const circlesData: CircleData[] = [
     id: 16,
     name: "State Grid Corporation of China",
     numberOfPersons: 1361000,
-    yearlyTurnOver: 546000000000,
+    yearlyTurnOver: 555000000000,
     groupPredicate: "working at the",
     imageFileName: "images/state-grid.webp",
     trivia: {
@@ -305,7 +305,12 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China",
       },
     },
-    sources: [],
+    sources: [
+      {
+        name: "Wikipedia",
+        url: "https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China",
+      },
+    ],
   },
   {
     id: 17,
