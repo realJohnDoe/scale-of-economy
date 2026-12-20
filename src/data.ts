@@ -509,10 +509,6 @@ export const circlesData: CircleData[] = [
         url: "https://en.wikipedia.org/wiki/IKEA",
       },
       {
-        name: "Ikea",
-        url: "https://www.ikea.com/global/en/our-business/how-we-work/year-in-review-fy25/",
-      },
-      {
         name: "ECB",
         url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
       },
