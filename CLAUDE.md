@@ -1,8 +1,10 @@
 # Instructions for Claude
 
-- Use pnpm, never npm or yarn.
-- Before pushing, run the checks CI runs: `pnpm install --frozen-lockfile`,
-  `pnpm run lint`, `pnpm test`, `pnpm run build`.
+- Use Bun (`packageManager` in `package.json` pins the version), never pnpm, npm
+  or yarn. It installs, lints, type-checks and runs the tests; Vite builds.
+- If `bun` is missing, install it with `npm install -g bun@1.5.0`.
+- Before pushing, run the checks CI runs: `bun ci`, `bun run lint`,
+  `bun run test`, `bun run build`.
 
 ## Workshop
 

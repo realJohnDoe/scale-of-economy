@@ -1,0 +1,24 @@
+[install]
+# Refuse package versions published less than 24 h ago. Matches the Dependabot
+# cooldown in .github/dependabot.yml.
+minimumReleaseAge = "24 hours"
+
+# On top of Bun's default rules (ESLint, typescript-eslint and React basics):
+# the React Compiler rules, fast refresh and no `require()`, all built into Bun.
+[lint.rules]
+"react/static-components" = "error"
+"react/use-memo" = "error"
+"react/preserve-manual-memoization" = "error"
+"react/incompatible-library" = "warn"
+"react/immutability" = "error"
+"react/globals" = "error"
+"react/refs" = "error"
+"react/set-state-in-effect" = "error"
+"react/error-boundaries" = "error"
+"react/purity" = "error"
+"react/set-state-in-render" = "error"
+"react/unsupported-syntax" = "warn"
+"react/config" = "error"
+"react/gating" = "error"
+"react/only-export-components" = ["error", { allowConstantExport = true }]
+"@typescript-eslint/no-require-imports" = "error"
