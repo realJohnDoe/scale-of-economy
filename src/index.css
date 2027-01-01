@@ -1,18 +1,21 @@
 @import "tailwindcss";
 
 @layer base {
-  html {
-    /* Ensure html doesn't interfere with body scrolling */
+  /* Light or dark, following the system. */
+  :root {
+    color-scheme: light dark;
   }
 
   body {
     margin: 0;
     overflow-x: auto;
     overflow-y: hidden;
+    background: light-dark(#fff, var(--color-gray-900));
+    color: light-dark(#000, var(--color-gray-100));
   }
 
   :focus-visible {
-    outline: 2px solid #0b5fff;
+    outline: 2px solid light-dark(#0b5fff, #7fb2ff);
     outline-offset: 2px;
   }
 }
