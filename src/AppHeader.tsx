@@ -26,7 +26,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({ orderBy, setOrderBy }) => {
             <div className="pointer-events-auto">
               <Dropdown orderBy={orderBy} setOrderBy={setOrderBy} />
             </div>
-            <div className="text-xs text-gray-500 pointer-events-auto landscape:absolute landscape:right-4 landscape:bottom-0">
+            <div className="text-xs text-gray-500 dark:text-gray-400 pointer-events-auto landscape:absolute landscape:right-4 landscape:bottom-0">
               <a href="https://realjohndoe.github.io/" className="hover:underline">
                 by Johannes Döllinger
               </a>
@@ -43,7 +43,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({ orderBy, setOrderBy }) => {
       </div>
 
       <div className="absolute left-1/2 -translate-x-1/2 top-[calc(4rem+env(safe-area-inset-top))] bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-0">
-        <div className="w-[min(90vw,24rem)] landscape:w-80 h-full md:w-110 landscape:md:w-110 rounded-lg bg-gray-200" />
+        <div className="w-[min(90vw,24rem)] landscape:w-80 h-full md:w-110 landscape:md:w-110 rounded-lg bg-gray-200 dark:bg-gray-800" />
       </div>
     </div>
   );

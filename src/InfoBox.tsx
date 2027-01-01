@@ -90,7 +90,7 @@ const InfoBox: React.FC<InfoBoxProps> = ({
       )}
 
       {sources && sources.length > 0 && (
-        <div className="mt-4 text-sm text-gray-500 pointer-events-auto">
+        <div className="mt-4 text-sm text-gray-500 dark:text-gray-400 pointer-events-auto">
           [
           {sources.map((source, index) => (
             <React.Fragment key={index}>
