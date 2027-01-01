@@ -47,7 +47,9 @@ export function ScrollSpace({
 
     el.scrollTo({
       left: scrollToIndex * itemDistance,
-      behavior: "smooth",
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
     });
   }, [scrollToIndex, itemDistance]);
 
